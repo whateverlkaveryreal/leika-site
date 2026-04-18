@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ACCESSING SYSTEM...</title>
+</head>
+<body style="background:black; color:lime; font-family:monospace;">
+
+<h2>Initializing Hack...</h2>
+
+<pre id="hack"></pre>
+
+<script>
+let text = [
+  "Connecting to server...",
+  "Accessing database...",
+  "Bypassing firewall...",
+  "Decrypting passwords...",
+  "Uploading virus...",
+  "Hack complete!"
+];
+
+let i = 0;
+
+setInterval(() => {
+  document.getElementById("hack").innerHTML += text[i] + "\n";
+  i++;
+  if (i >= text.length) i = 0;
+}, 1000);
+</script>
+
+</body>
+</html>
